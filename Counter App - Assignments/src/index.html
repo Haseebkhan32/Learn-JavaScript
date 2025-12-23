@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body class="bg-black h-[100vh] relative">
+    <header class="fixed top-10 left-[50%] -translate-x-1/2 -translate-y-1/2">
+        <nav class="text-white flex justify-center gap-4 mt-3 text-3xl ">
+            <i id="info-btn" class="ri-information-fill transition-all duration-100  hover:scale-125"></i>
+            <i id="setting-btn" class="ri-settings-3-fill transition-all duration-100  hover:scale-125"></i>
+            <i id="reset-1-btn" class="ri-reset-right-line transition-all duration-100  hover:scale-125"></i>
+        </nav>
+    </header>
+    <main class="h-full flex justify-center items-center">
+        <h1 id="zero" class="text-[25vw] font-semibold text-white">0</h1>
+        <button id="minus"><i class=" hover:scale-110 cursor-pointer text-white hover:border-white transition-all 
+                duration-300 absolute to-50% left-10 py-3.5 px-4 text-3xl rounded-full bg-transparent border h over:border-2 opacity-40 hover:opacity-100
+                 border-white font-bold ri-subtract-fill"></i></button>
+        <button id="add"><i class="hover:scale-110 cursor-pointer text-white hover:border-white transition-all duration-300 absolute 
+                to-50% right-10 py-3.5 px-4 text-3xl rounded-full bg-transparent border h over:border-2 opacity-40 hover:opacity-100
+                 border-white font-bold ri-add-large-fill"></i></button>
+
+                 <div id="AVAILABLE" class="hidden text-center text-white absolute bottom-10 ">
+                    <div id="availablecount" class="text-4xl my-2">2</div>
+                     <div id="availabletext">AVAILABLE</div>
+                 </div>
+
+    </main>
+
+    <div id="Reset"
+        class="hidden h-[100vh] w-full absolute z-10 top-0 backdrop-blur-lg bg-black text-white  transition-all duration-1000 ease-in flex justify-center items-center flex-col ">
+        <button id="close"><i class="close hover:scale-110 cursor-pointer text-white hover:border-white transition-all 
+                duration-300 absolute top-5 right-10 py-3.5 px-4 text-3xl rounded-full bg-transparent border h over:border-2 opacity-40 hover:opacity-100
+                 border-white font-bold ri-close-large-fill"></i></button>
+
+        <h1 class="text-4xl py-11 ">Reset Counter?</h1>
+        <button id="yes"
+            class="block text-3xl hover:border hover:border-white py-4 px-16 rounded-2xl my-2 hover:scale-110 transition-all duration-100 ">Yes</button>
+        <button id="Cancel"
+            class="text-3xl hover:border hover:border-white py-4 px-10 rounded-2xl my-2 transition-all duration-100  hover:scale-110 ">Cancel</button>
+    </div>
+
+    <div id="info"
+        class=" hidden h-[100vh] w-full absolute z-10 top-0 backdrop-blur-lg bg-black text-white  transition-all duration-1000 ease-in flex justify-center items-center flex-col">
+        <button id="info-close-btn"><i class=" hover:scale-110 cursor-pointer text-white hover:border-white transition-all 
+                duration-300 absolute top-5 right-10 py-3.5 px-4 text-3xl rounded-full bg-transparent border h over:border-2 opacity-40 hover:opacity-100
+                 border-white font-bold ri-close-large-fill"></i></button>
+        <h1 class="text-5xl py-11 font-bold ">Simple Counter</h1>
+        <div class="text-2xl">A simple tool for counting things and keeping</div>
+        <div class="text-2xl">track of numbers. <a href="" class="underline decoration-dotted "> Learn more</a></div>
+        <button id=""
+            class="bg-[#FB6263] text-2xl font-bold  py-5  px-6 rounded-2xl my-2 transition-all duration-300  hover:scale-110 my-8">Buy
+            me a coffee <i class="ri-heart-fill"></i></button>
+        <div class="text-2xl">by <a href="" class="underline decoration-dotted">Haseeb Dev</a></div>
+    </div>
+
+    <div id="setting"
+        class="hidden h-[100vh] w-full absolute z-10 top-0 backdrop-blur-lg bg-black text-white  transition-all duration-1000 ease-in flex justify-center items-center  flex-col">
+
+        <button id="setting-close-btn"><i class=" hover:scale-110 cursor-pointer text-white hover:border-white transition-all 
+                duration-300 absolute top-5 right-10 py-3.5 px-4 text-3xl rounded-full bg-transparent border h over:border-2 opacity-40 hover:opacity-100
+                 border-white font-bold ri-close-large-fill"></i></button>
+        <div class=" border border-white w-77  py-8 flex justify-center items-center rounded-2xl">
+            <h3 class="text-2xl">Set count = </h3>
+            <input id="setcount" type="number" class="w-22 bg-white text-3xl mx-3 text-black px-1 rounded ">
+        </div>
+        <div class=" h-44 border border-white w-77  py-8 flex justify-center77 items-center rounded-2xl my-6 flex-col">
+            <div class="flex justify-center items-center">
+                <h3 class="text-2xl inline-block">Limits Off / On </h3>
+                <label class="switch inline mx-3">
+                    <input id="slide" type="checkbox" class="on">
+                    <span class="slider "></span>
+                </label>
+            </div>
+            <div id="Maximum" class="hidden flex justify-center items-center pt-10 ">
+                <h3 class="text-2xl">Maximum = </h3>
+                <input id="Maximuminput" type="number" class="w-22 bg-white text-3xl mx-3 text-black px-1 rounded ">
+            </div>
+
+
+        </div>
+        <div
+            class="parent w-77 h-54 border-2 rounded-xl border-gray-100 p-5 grid grid-cols-4 grid-rows-3 gap-x-5 gap-y-3">
+
+            <div id="" data-child
+                class="childe box1 bg-black w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110 shadow-[0_0_8px_6px_rgba(255,255,255,0.75)]">
+            </div>
+            <div id="" data-child
+                class="child box2 bg-white w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box3 bg-[#FF1493] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box4 bg-[#BA55D3] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box5 bg-[#8A2BE2] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box6 bg-[#708090] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box7 bg-[#00CED1] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box8 bg-[#20B2AA] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box9 bg-[#4169E1] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box10 bg-[#1E90FF] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box11 bg-[#00BFFF] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+            <div id="" data-child
+                class="child box12 bg-[#4682B4] w-12 h-12 rounded cursor-pointer transition-all duration-300 hover:scale-110">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
